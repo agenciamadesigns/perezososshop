@@ -18,6 +18,8 @@
 
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
+  <link rel="stylesheet" href="banner.css">
+<script src="banner.js" defer></script>
 </head>
 
 <body>
@@ -59,6 +61,24 @@
   </nav>
 
   <main>
+
+    <div class="banner-carousel" id="banner-carousel" role="region" aria-label="Promociones">
+  <div class="banner-track">
+    <a class="banner-slide" href="#catalogo" data-search="Silly Sloth">
+      <img src="assets/banners/banner1.jpg" alt="Ver colección Silly Sloth">
+    </a>
+    <a class="banner-slide" href="#catalogo" data-search="Silly Sloth">
+      <img src="assets/banners/banner2.jpg" alt="Banner 2">
+    </a>
+    <a class="banner-slide" href="#catalogo" data-search="Silly Sloth">
+      <img src="assets/banners/banner3.jpg" alt="Banner 3">
+    </a>
+  </div>
+  <button type="button" class="banner-arrow banner-prev" aria-label="Banner anterior">‹</button>
+  <button type="button" class="banner-arrow banner-next" aria-label="Banner siguiente">›</button>
+  <div class="banner-dots"></div>
+</div>
+
     <section class="catalog-section" id="catalogo">
       <div class="section-heading">
         <div>

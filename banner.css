@@ -1,0 +1,37 @@
+/* Banner rotativo - Perezosos Shop */
+.banner-carousel {
+  position: relative;
+  width: min(100% - 32px, 1200px);
+  margin: 24px auto 0;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #fde5f1;
+  touch-action: pan-y;
+}
+.banner-track { display: flex; transition: transform .6s ease; }
+.banner-slide { flex: 0 0 100%; min-width: 0; }
+.banner-slide img { width: 100%; aspect-ratio: 1485 / 358; object-fit: cover; }
+.banner-arrow {
+  position: absolute; top: 50%; transform: translateY(-50%);
+  width: 36px; height: 36px; border: 0; border-radius: 50%;
+  background: rgba(255,253,251,.9); font-size: 22px; line-height: 1;
+}
+.banner-prev { left: 10px; }
+.banner-next { right: 10px; }
+.banner-dots {
+  position: absolute; bottom: 8px; left: 0; right: 0;
+  display: flex; justify-content: center; gap: 8px; pointer-events: none;
+}
+.banner-dots button {
+  width: 10px; height: 10px; padding: 0; pointer-events: auto;
+  border: 1px solid #442b28; border-radius: 99px; background: #fffdfb;
+}
+.banner-dots button[aria-current="true"] { width: 26px; background: #e957a5; }
+.banner-carousel + .catalog-section { padding-top: 40px; }
+@media (max-width: 700px) {
+  .banner-carousel { width: calc(100% - 20px); margin-top: 12px; border-radius: 12px; }
+  .banner-arrow { display: none; }
+  .banner-dots { bottom: 4px; }
+  .banner-dots button { width: 7px; height: 7px; }
+  .banner-dots button[aria-current="true"] { width: 18px; }
+}

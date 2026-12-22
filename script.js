@@ -135,7 +135,7 @@ const products = [
   id: 4,
   name: "Gorro Perezosos Shop",
   category: "Gorros",
-  price: 299,
+  price: 249,
   tag: "Favorita",
   image: "assets/productos/gorro.jpg",
   colors: ["#000000"],
@@ -407,7 +407,7 @@ const products = [
   id: 12,
   name: "Gorro Silly Sloth ",
   category: "Gorros",
-  price: 299,
+  price: 249,
   image: "assets/productos/gorro2.jpg",
   colors: ["#000000"],
   description: "Sudadera cómoda, suave y perfecta para tu outfit favorito."
@@ -416,7 +416,7 @@ const products = [
   id: 13,
   name: "Playera Silly Sloth",
   category: "Playeras",
-  price: 299,
+  price: 250,
   image: "assets/productos/playerasilly-negra.jpg",
   variants: [
     {
