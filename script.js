@@ -341,6 +341,113 @@ const products = [
   colors: ["#000000", "#661b2a", "#07284e", "#3a393f", "#c9c5cf",],
   description: "Sudadera cómoda, suave y perfecta para tu outfit favorito."
 },
+{
+  id: 10,
+  name: "Sudadera Cuello Redondo Perezosos Shop",
+  category: "Sudaderas",
+  price: 299,
+  image: "assets/productos/sudaderacuelloredondo_marino.jpg",
+  variants: [
+    {
+      name: "Sudadera Negra",
+      hex: "#000000",
+      image: "assets/productos/sudaderacuelloredondo_negra.jpg"
+    },
+    {
+      name: "Azul Marino",
+      hex: "#07284e",
+      image: "assets/productos/sudaderacuelloredondo_marino.jpg"
+    },
+        {
+      name: "Oxford",
+      hex: "#3a393f",
+      image: "assets/productos/sudaderacuelloredondo_oxford.jpg"
+    },
+    {
+      name: "Gris Heather",
+      hex: "#c9c5cf",
+      image: "assets/productos/sudaderacuelloredondo_gris.jpg"
+    },
+  ],
+  colors: ["#000000", "#07284e", "#3a393f", "#c9c5cf"],
+  description: "Sudadera cómoda, suave y perfecta para tu outfit favorito."
+},
+{
+  id: 11,
+  name: "Jogger Silly Sloth",
+  category: "Joggers",
+  price: 299,
+  image: "assets/productos/joggerletras-negra.jpg",
+  variants: [
+    {
+      name: "Negra",
+      hex: "#000000",
+      image: "assets/productos/joggerletras-negra.jpg"
+    },
+    {
+      name: "Azul Marino",
+      hex: "#07284e",
+      image: "assets/productos/joggerletras-marino.jpg"
+    },
+        {
+      name: "Oxford",
+      hex: "#3a393f",
+      image: "assets/productos/joggerletras-oxford.jpg"
+    },
+    {
+      name: "Gris Heather",
+      hex: "#c9c5cf",
+      image: "assets/productos/joggerletras-gris.jpg"
+    },
+  ],
+  colors: ["#000000", "#07284e", "#3a393f", "#c9c5cf"],
+  description: "Sudadera cómoda, suave y perfecta para tu outfit favorito."
+},
+{
+  id: 12,
+  name: "Gorro Silly Sloth ",
+  category: "Gorros",
+  price: 299,
+  image: "assets/productos/gorro2.jpg",
+  colors: ["#000000"],
+  description: "Sudadera cómoda, suave y perfecta para tu outfit favorito."
+},
+{
+  id: 13,
+  name: "Playera Silly Sloth",
+  category: "Playeras",
+  price: 299,
+  image: "assets/productos/playerasilly-negra.jpg",
+  variants: [
+    {
+      name: "Negra",
+      hex: "#000000",
+      image: "assets/productos/playerasilly-negra.jpg"
+    },
+    {
+      name: "Azul Marino",
+      hex: "#07284e",
+      image: "assets/productos/playerasilly-marino.jpg"
+    },
+        {
+      name: "Vino",
+      hex: "#661b2a",
+      image: "assets/productos/playerasilly-vino.jpg"
+    },
+            {
+      name: "Azul Rey",
+      hex: "#345bbe",
+      image: "assets/productos/playerasilly-rey.jpg"
+    },
+    {
+      name: "Gris Heather",
+      hex: "#c9c5cf",
+      image: "assets/productos/playerasilly-gris.jpg"
+    },
+  ],
+  colors: ["#000000", "#07284e", "#661b2a", "#345bbe", "#c9c5cf"],
+  description: "Playera Premium | 100% Algodón Peinado- 150 Gramos"
+},
 ];
 
 /* NOMBRES DE COLORES */
